@@ -1,0 +1,30 @@
+{
+ "2026-11": {
+  "usd": 8.9366,
+  "calls": 481,
+  "searches": 63,
+  "by_purpose": {
+   "theme": 0.0121,
+   "classify_videos": 0.3282,
+   "events": 4.4339,
+   "profile": 0.3806,
+   "news_stories": 0.1156,
+   "archive_popup_goods": 1.8158,
+   "archive_collab_ad": 1.8505
+  },
+  "updated": "2026-11-30T22:31:07+09:00"
+ },
+ "2026-12": {
+  "usd": 1.3544,
+  "calls": 93,
+  "searches": 12,
+  "by_purpose": {
+   "classify_videos": 0.0675,
+   "news_stories": 0.0095,
+   "events": 0.4211,
+   "archive_popup_goods": 0.4163,
+   "archive_collab_ad": 0.44
+  },
+  "updated": "2026-12-07T01:31:14+09:00"
+ }
+}
