@@ -1,0 +1,36 @@
+{
+ "melon_week": {
+  "top": [
+   {
+    "rank": 1,
+    "song": "Lowkey",
+    "artist": "PLAVE,RIIZE"
+   },
+   {
+    "rank": 2,
+    "song": "Love is Blind (Feat. Jung Kook of BTS)",
+    "artist": "코드 쿤스트 (CODE KUNST),정국"
+   },
+   {
+    "rank": 3,
+    "song": "기립 (GiiiRIP)",
+    "artist": "BIGBANG (빅뱅)"
+   },
+   {
+    "rank": 4,
+    "song": "REBELS",
+    "artist": "이세계아이돌 (ISEGYE IDOL)"
+   },
+   {
+    "rank": 5,
+    "song": "Love Again (feat. 제나 of RESCENE)",
+    "artist": "한해,문세윤"
+   }
+  ],
+  "total": 20,
+  "rescene": [],
+  "url": "https://www.melon.com/melonaward/weekAward.htm",
+  "fetched_at": "2026-12-12T20:00:59+09:00"
+ },
+ "updated": "2026-12-12T20:00:59+09:00"
+}
